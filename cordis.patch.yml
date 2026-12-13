@@ -1,0 +1,7 @@
+# dsh-prompt-polish — Host + Client bundle patch
+#
+# The Host row serves the authenticated rewrite route; the Client row is
+# declared by package.json's dsh.client section and is composed by the host.
+- insert:
+    - id: prompt-polish
+      name: dsh-prompt-polish
